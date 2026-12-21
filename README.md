@@ -369,7 +369,7 @@ class Engineer(Ram):
 ---
 
 <!--YEAR_PROGRESS_START-->
-⏳ Year progress { █████████████████████████████▁ } 96.74 % I still have time to learn more Techs this year
+⏳ Year progress { █████████████████████████████▁ } 97.02 % I still have time to learn more Techs this year
 <!--YEAR_PROGRESS_END-->
 
 
